@@ -30,3 +30,4 @@ gallery()
 // reduce file size
 // crop images to same size
 // when click on image, pop out to full ratio (landscape/portrait)
+// testing gitpages
