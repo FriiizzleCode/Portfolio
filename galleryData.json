@@ -1,0 +1,33 @@
+[
+  {
+    "imageName": "Girlies",
+    "file": "./images/Evil1_Evil2.png",
+    "caption": "Inspired by deception and conflict",
+    "alt": ""
+  },
+  {
+    "imageName": "Me",
+    "file": "./images/Love_Eyesclip.png",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "imageName": "PEAK Tower",
+    "file": "./images/PEAK_1.png",
+    "caption": "",
+    "alt": ""
+  },
+  {
+    "imageName": "F4ulter Star gazing",
+    "file": "./images/F4BD.png",
+    "caption": "",
+    "alt": "",
+    "objectPosition": "right"
+  },
+  {
+    "imageName": "Five Year Affiliate Poster",
+    "file": "./images/FiveYearAffiliatePoster.png",
+    "caption": "",
+    "alt": ""
+  }
+]
