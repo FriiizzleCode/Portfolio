@@ -8,26 +8,26 @@
   {
     "imageName": "Me",
     "file": "./images/Love_Eyesclip.png",
-    "caption": "",
-    "alt": ""
+    "caption": "Idk I was just feeling weird.",
+    "alt": "Funky character of myself with heart shaped glasses, a wild expression and a cute summer outfit."
   },
   {
     "imageName": "PEAK Tower",
     "file": "./images/PEAK_1.png",
-    "caption": "",
-    "alt": ""
+    "caption": "Exploring new brush and colour techniques with my favourite PEAK characters.",
+    "alt": "Characters from the game PEAK."
   },
   {
     "imageName": "F4ulter Star gazing",
     "file": "./images/F4BD.png",
-    "caption": "",
-    "alt": "",
+    "caption": "Illistration for my good friend F4ulter.",
+    "alt": "Sentient android experiencing a meteor shower",
     "objectPosition": "right"
   },
   {
     "imageName": "Five Year Affiliate Poster",
     "file": "./images/FiveYearAffiliatePoster.png",
-    "caption": "",
-    "alt": ""
+    "caption": "A drawing for my fifth year streaming as a Twitch Affiliate. Thank you for star gazing with me!",
+    "alt": "Five year's of affilate with my community on Twitch! Friiizzle and the crew star gazing."
   }
 ]
